@@ -126,7 +126,6 @@ jobs:
         with:
           files: |
             artifacts/*.bin
-            artifacts/*.elf
           generate_release_notes: true
           body: |
             ESP8266 build with the MycilaPID anti-windup backport
