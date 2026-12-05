@@ -136,5 +136,9 @@ jobs:
             - `filesystem_nodemcu_8266_*.bin` — LittleFS image (web interface);
               flash it if the portal comes up empty
 
-            Settings are reset by flashing — note them down first.
+            **Before flashing:** open the web portal, go to the Upgrade page and
+            press **Backup** to save `backup.json`. After flashing, restore it
+            with the same page. Settings live in flash and are erased by the
+            firmware image.
+
             See `BACKPORT-ESP8266.md` for details.
