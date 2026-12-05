@@ -1,5 +1,25 @@
 <div align="center">
 
+   [![License](https://img.shields.io/github/license/FerrumLogic/OTGateway-ESP8266.svg)](LICENSE.txt)
+
+</div>
+
+> **This is a fork of [Laxilef/OTGateway](https://github.com/Laxilef/OTGateway), cut from tag `1.6.0`.**
+> It exists for one reason: upstream dropped ESP8266 support in the `dev` branch (v2.0.0),
+> so the PID anti-windup fix ([#292](https://github.com/Laxilef/OTGateway/issues/292),
+> commit [`be6bbab`](https://github.com/Laxilef/OTGateway/commit/be6bbab16afde7c9eb9ed2ba7abfdaaaed7afca0))
+> is not available for ESP8266 boards there.
+>
+> This repository keeps the 1.6.0 codebase and changes only the PID implementation.
+> Details: [BACKPORT-ESP8266.md](BACKPORT-ESP8266.md).
+>
+> Firmware builds automatically — grab it from [Releases](https://github.com/FerrumLogic/OTGateway-ESP8266/releases)
+> or from the `main` branch artifacts. Original upstream documentation follows below.
+
+---
+
+<div align="center">
+
    [![GitHub version](https://img.shields.io/github/release/Laxilef/OTGateway.svg?include_prereleases)](https://github.com/Laxilef/OTGateway/releases)
    [![GitHub download](https://img.shields.io/github/downloads/Laxilef/OTGateway/total.svg)](https://github.com/Laxilef/OTGateway/releases/latest)
    [![License](https://img.shields.io/github/license/Laxilef/OTGateway.svg)](LICENSE.txt)
