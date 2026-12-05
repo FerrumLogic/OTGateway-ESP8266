@@ -1,6 +1,6 @@
 name: Build ESP8266
 
-# Fork-specific workflow: builds the ESP8266 backport line.
+# Builds the ESP8266 line of this repository.
 # Upstream's build.yaml lives only on `dev`, is guarded to the Laxilef owner
 # and requires firmware.factory.bin, which ESP8266 never produces.
 
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - esp8266-mycilapid-backport
+      - main
     tags:
       - "v*"
     paths-ignore:
